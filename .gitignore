@@ -1,0 +1,12 @@
+# Office lock files and system files
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
