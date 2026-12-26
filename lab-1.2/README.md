@@ -8,7 +8,7 @@ Lab page: https://software-design-and-development.vercel.app/lab-work/unit-1/#la
 
 Tick each task (`[x]`) when it is done and committed.
 
-- [ ] Task 1 — Set up your lab repository
+- [ ] Task 1 — Complete your lab repository
 - [ ] Task 2 — Write the backlog as issues
 - [ ] Task 3 — Plan the sprint
 

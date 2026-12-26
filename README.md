@@ -42,5 +42,6 @@ Tick a lab (replace ☐ with ☑) when you have turned it in on Google Classroom
 4. **Push** before you leave.
 5. Keep your report in `report/`.
 
-This repository is private: only you and your instructor can see it. Do not share it.
-# lab-template
+Keep this repository **private** until the results are out, with your instructor (`ritushishir`)
+as a collaborator: only the two of you can see it. Do not share it. After the results it is yours
+to keep, or to make public as part of your portfolio.
